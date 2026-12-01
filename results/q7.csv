@@ -1,0 +1,5 @@
+segment,customers,avg_spend,revenue_share_pct
+"1 Champions (recent, high spend)",23599,235.0,42.0
+"2 At risk (high spend, not recent)",23079,237.0,41.3
+"3 Promising (recent, low spend)",23079,47.0,8.2
+"4 Lost (old, low spend)",23601,47.0,8.5
